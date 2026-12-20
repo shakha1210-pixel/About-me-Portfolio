@@ -9,7 +9,7 @@
   <strong>Turning ambitious product ideas into structured, testable software.</strong>
   <br /><br />
   <a href="mailto:shakha1210@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/shakha1210-pixel"><img src="https://img.shields.io/badge/GITHUB-PROFILE-1e293b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://github.com/shakha1210-pixel"><img src="[https://img.shields.io/badge/GITHUB-PROFILE-1e293b?style=for-the-badge&logo=github&logoColor=white](https://www.vecteezy.com/free-photos/web-development-banner)" alt="GitHub profile" /></a>
   <br /><br />
   <sub>UZBEKISTAN · UTC+5 &nbsp; / &nbsp; UZBEK — NATIVE &nbsp; / &nbsp; ENGLISH — B1, WORKING TOWARD B2</sub>
 </div>
